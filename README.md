@@ -1,6 +1,8 @@
 # ResumeForge
 
-ResumeForge is a functional, browser-based resume builder with complete resume editing, real-time previews, multiple templates, local ATS analysis, theme customization, automatic local saving, and watermark-free PDF export.
+ResumeForge is a functional, browser-based resume builder with complete resume editing, real-time previews, multiple templates, local ATS analysis, theme customization, automatic local saving, and watermark-free PDF export. This tool help and guide the beginners in creating their own resume for free.
+
+## Live demo link: https://resume-forge-9a6q0wdaz-snehakallurus-projects.vercel.app/
 
 ## Project verification
 
