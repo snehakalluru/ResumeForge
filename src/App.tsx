@@ -32,6 +32,6 @@ export default function App(){
     <header className="topbar"><div><div className="logo">Resume<span>Forge</span></div><p>Build a resume that reads beautifully—to people and parsers.</p></div><ThemeCustomizer value={theme} onChange={setTheme}/></header>
     <TemplateGallery selected={template} onSelect={selectTemplate}/>
     <main className="workspace" ref={editorRef}><ResumeBuilder data={data} onChange={setData} template={template} onLoadSample={loadSample}/><aside className="ats-column"><ATSDashboard result={result} visible={hasRun}/><section className="glass-card action-card"><div><h3>Job description match</h3><p>Paste a target role to compare its keywords with your resume.</p></div><div className="button-row"><button className="btn ghost" onClick={()=>setShowJd(v=>!v)}>Import JD</button><button className="btn" onClick={()=>{setHasRun(true);setShowJd(true)}}>Run ATS Check</button></div>{showJd&&<textarea className="jd-input" value={jd} onChange={e=>setJd(e.target.value)} placeholder="Paste the complete job description here…"/>}</section></aside></main>
-    <footer><div><strong>Developed by</strong><div>Kalluru Sneha</div><a href="mailto:snehakalluru91@gmail.com">snehakalluru91@gmail.com</a></div><a className="btn footer-btn" href="https://digitalheroesco.com" target="_blank" rel="noreferrer">Built for Digital Heroes</a></footer>
+
   </div>
 }

@@ -200,9 +200,6 @@ Recommended manual test coverage:
 **Email:** <snehakalluru91@gmail.com>  
 **GitHub:** <https://github.com/snehakalluru>
 
-## Sponsor Link
-
-The application footer includes a visible **Built for Digital Heroes** button linking to <https://digitalheroesco.com>.
 
 ## License
 
